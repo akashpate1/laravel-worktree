@@ -1,6 +1,6 @@
 <?php
 
-namespace VendorName\Skeleton\Database\Factories;
+namespace AkashPate1\LaravelWorktree\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 
