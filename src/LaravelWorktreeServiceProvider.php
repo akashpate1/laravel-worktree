@@ -2,9 +2,9 @@
 
 namespace AkashPate1\LaravelWorktree;
 
+use AkashPate1\LaravelWorktree\Commands\LaravelWorktreeCommand;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use AkashPate1\LaravelWorktree\Commands\LaravelWorktreeCommand;
 
 class LaravelWorktreeServiceProvider extends PackageServiceProvider
 {

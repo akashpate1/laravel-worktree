@@ -2,9 +2,9 @@
 
 namespace AkashPate1\LaravelWorktree\Tests;
 
+use AkashPate1\LaravelWorktree\LaravelWorktreeServiceProvider;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Orchestra\Testbench\TestCase as Orchestra;
-use AkashPate1\LaravelWorktree\LaravelWorktreeServiceProvider;
 
 class TestCase extends Orchestra
 {
